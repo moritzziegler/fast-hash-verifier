@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fast-hash-verifier"
+version = "0.8.8"
+description = "Lightweight Python CLI utility (ea2f58) for hash verifier with clean stdout formatting."
+authors = [{ name = "moritzziegler" }]
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+dependencies = []
+
+[project.scripts]
+hash-verifier = "hash_verifier.cli:main"
