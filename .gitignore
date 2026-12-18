@@ -1,0 +1,11 @@
+# moritzziegler local ignores (ea2f58)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+.ruff_cache/
